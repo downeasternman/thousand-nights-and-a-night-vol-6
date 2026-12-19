@@ -8,14 +8,18 @@ The cover shows travellers and their horses before the closed gates of the City 
 
 ## Download
 
-- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-6.epub) for phones, computers, and most reading apps.
-- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-6.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
+- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-6.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-6.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
+The same files are in this repository. The contents list opens with Burton’s tales, and each night from the Five Hundred and Thirty-seventh Night through the Six Hundred and Thirty-sixth Night sits under the tale where it begins. Poems are set so each verse stays readable on a phone or a Kobo. Click a note number to open the note, then use the return mark to go back to the sentence.
 
 ## What is in Volume 6
 
 Volume 6 contains Sindbad the Seaman, including the seven voyages and the Calcutta version of the seventh voyage. It then gives the City of Brass, the Craft and Malice of Women with the tales told inside it, and Judar and His Brethren. It closes with the opening of the History of Gharib and His Brother Ajib. That history continues in the next volume.
+
+## Notes
+
+All 364 notes are linked. A note number opens the note at the end of that section, and the return mark goes back to the sentence.
 
 ## Other volumes
 
@@ -24,13 +28,13 @@ Volume 6 contains Sindbad the Seaman, including the seven voyages and the Calcut
 - [Volume 3](https://github.com/downeasternman/thousand-nights-and-a-night-vol-3)
 - [Volume 4](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4)
 - [Volume 5](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5)
-- [Volume 6](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6)
 - [Volume 7](https://github.com/downeasternman/thousand-nights-and-a-night-vol-7)
+- [Volume 8](https://github.com/downeasternman/thousand-nights-and-a-night-vol-8)
 - [All Burton editions](https://downeasternman.github.io/burton-editions/)
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights and prepare the Pilgrimage as two volumes.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
